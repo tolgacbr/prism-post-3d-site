@@ -143,7 +143,7 @@ renderer.outputColorSpace = THREE.SRGBColorSpace
 
 const pointer = new THREE.Vector2()
 const targetPointer = new THREE.Vector2()
-const clock = new THREE.Clock()
+const startTime = performance.now()
 
 const nebula = createNebula()
 scene.add(nebula)
@@ -276,7 +276,7 @@ function onResize() {
 }
 
 function animate() {
-  const elapsed = clock.getElapsedTime()
+  const elapsed = (performance.now() - startTime) / 1000
   pointer.lerp(targetPointer, 0.055)
 
   const motionScale = reducedMotion ? 0.18 : 1
