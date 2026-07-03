@@ -8,111 +8,101 @@ if (!app) {
 }
 
 app.innerHTML = `
-  <canvas id="stage" aria-label="Cinematic 3D particle stage"></canvas>
+  <canvas id="stage" aria-label="Abstract grading suite rendered in 3D"></canvas>
 
   <header class="site-header" aria-label="Primary navigation">
     <a class="brand" href="#top" aria-label="Prism Post home">
-      <span class="brand-mark">P</span>
-      <span>PRISM POST</span>
+      <span>PRISM</span>
+      <span>POST</span>
     </a>
     <nav>
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
+      <a href="#reel">Reel</a>
+      <a href="#index">Index</a>
+      <a href="#contact">Brief</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero-section" aria-labelledby="hero-title">
+  <main id="top" class="page-shell">
+    <section class="mark hero-mark" aria-labelledby="hero-title">
+      <div class="frame-label">
+        <span>THE SUITE</span>
+        <span>WEBGL FILM STILL 01</span>
+      </div>
       <div class="hero-copy">
-        <p class="eyebrow">Color, finishing, VFX and motion</p>
-        <h1 id="hero-title">Post production for films that need a pulse.</h1>
-        <p class="hero-lede">
-          We shape campaign films, launch visuals and music videos with cinematic grade,
-          fluid motion systems and WebGL-ready art direction.
-        </p>
-        <div class="hero-actions" aria-label="Primary actions">
-          <a class="button primary" href="#work">View reel</a>
-          <a class="button secondary" href="mailto:studio@prismpost.example">Start a brief</a>
-        </div>
+        <p class="eyebrow">Color / finishing / invisible effects</p>
+        <h1 id="hero-title">A post house built around light.</h1>
       </div>
-      <aside class="hero-meta" aria-label="Studio highlights">
-        <div>
-          <span>01</span>
-          <strong>Realtime look-dev</strong>
-        </div>
-        <div>
-          <span>02</span>
-          <strong>HDR color pipeline</strong>
-        </div>
-        <div>
-          <span>03</span>
-          <strong>3D motion worlds</strong>
-        </div>
-      </aside>
+      <p class="side-note">
+        One continuous grading-suite scene. Scroll moves the camera through work,
+        texture, signal and silence.
+      </p>
     </section>
 
-    <section class="ticker" aria-label="Studio capabilities">
-      <span>Online Edit</span>
-      <span>Color Grade</span>
-      <span>VFX Cleanup</span>
-      <span>CGI Product Films</span>
-      <span>Motion Design</span>
-      <span>Sound Polish</span>
+    <section id="reel" class="mark reel-mark" aria-labelledby="reel-title">
+      <div class="chapter">
+        <span>02</span>
+        <h2 id="reel-title">Projected footage, glass, calibrated darkness.</h2>
+      </div>
+      <p>
+        Campaign films, launch pieces and music videos are finished as one image
+        system: edit, grade, clean-up, motion and delivery behaving like a single shot.
+      </p>
     </section>
 
-    <section id="work" class="work-section" aria-labelledby="work-title">
-      <div class="section-heading">
-        <p class="eyebrow">Selected projects</p>
-        <h2 id="work-title">Launch films, kinetic identities and spectral brand worlds.</h2>
+    <section id="index" class="mark index-mark" aria-labelledby="index-title">
+      <div class="chapter">
+        <span>03</span>
+        <h2 id="index-title">Selected work index</h2>
       </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <span>Automotive</span>
-          <h3>Aster EV Reveal</h3>
-          <p>Metallic product film with procedural light trails, interior composites and final grade.</p>
-        </article>
-        <article class="project-card">
-          <span>Music</span>
-          <h3>Low Sun Session</h3>
-          <p>Performance edit with volumetric haze, analog film damage and expressive title motion.</p>
-        </article>
-        <article class="project-card">
-          <span>Technology</span>
-          <h3>Helio OS Keynote</h3>
-          <p>Interface choreography, 3D device plates and polished social cutdowns for launch week.</p>
-        </article>
+      <div class="work-index">
+        <a href="mailto:studio@prismpost.example">
+          <span>ASTER EV REVEAL</span>
+          <span>CGI / grade / launch film</span>
+          <span>2026</span>
+        </a>
+        <a href="mailto:studio@prismpost.example">
+          <span>LOW SUN SESSION</span>
+          <span>online / beauty pass / title system</span>
+          <span>2025</span>
+        </a>
+        <a href="mailto:studio@prismpost.example">
+          <span>HELIO OS KEYNOTE</span>
+          <span>interface motion / device compositing</span>
+          <span>2025</span>
+        </a>
+        <a href="mailto:studio@prismpost.example">
+          <span>NIGHT SIGNALS</span>
+          <span>cleanup / grade / social cutdowns</span>
+          <span>2024</span>
+        </a>
       </div>
     </section>
 
-    <section id="services" class="services-section" aria-labelledby="services-title">
-      <div class="section-heading compact">
-        <p class="eyebrow">Pipeline</p>
-        <h2 id="services-title">Built for the last ten percent.</h2>
+    <section class="mark services-mark" aria-labelledby="services-title">
+      <div class="chapter">
+        <span>04</span>
+        <h2 id="services-title">Finishing as a controlled room.</h2>
       </div>
-      <div class="service-list">
+      <dl class="services-list">
         <div>
-          <span>01</span>
-          <h3>Creative conform</h3>
-          <p>Editorial precision, version control and delivery checks across every campaign format.</p>
+          <dt>Conform</dt>
+          <dd>Timeline discipline, version control and delivery maps.</dd>
         </div>
         <div>
-          <span>02</span>
-          <h3>Look and grade</h3>
-          <p>Color systems for beauty, tech and documentary work with calibrated HDR review.</p>
+          <dt>Color</dt>
+          <dd>Look development, SDR/HDR review and grade continuity.</dd>
         </div>
         <div>
-          <span>03</span>
-          <h3>VFX and motion</h3>
-          <p>Cleanup, compositing, 3D packshots and motion graphics that sit inside the footage.</p>
+          <dt>Composite</dt>
+          <dd>Cleanup, beauty, screens, matte work and motion inserts.</dd>
         </div>
-      </div>
+      </dl>
     </section>
 
-    <section id="contact" class="contact-section" aria-labelledby="contact-title">
-      <p class="eyebrow">New work</p>
-      <h2 id="contact-title">Send the rough cut. We will find the glow.</h2>
-      <a class="button primary" href="mailto:studio@prismpost.example">studio@prismpost.example</a>
+    <section id="contact" class="mark contact-mark" aria-labelledby="contact-title">
+      <p class="eyebrow">New brief</p>
+      <h2 id="contact-title">Bring the rough cut. Leave with the final image.</h2>
+      <a class="brief-link" href="mailto:studio@prismpost.example">studio@prismpost.example</a>
     </section>
   </main>
 `
@@ -124,14 +114,14 @@ if (!canvas) {
 }
 
 const scene = new THREE.Scene()
-scene.fog = new THREE.FogExp2(0x050608, 0.045)
+scene.background = new THREE.Color(0x050506)
+scene.fog = new THREE.FogExp2(0x050506, 0.045)
 
-const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 120)
-camera.position.set(0, 0.7, 9)
+const camera = new THREE.PerspectiveCamera(38, window.innerWidth / window.innerHeight, 0.1, 80)
+camera.position.set(-2.9, 1.45, 8.6)
 
 const renderer = new THREE.WebGLRenderer({
   canvas,
-  alpha: true,
   antialias: true,
   preserveDrawingBuffer: true,
   powerPreference: 'high-performance',
@@ -140,128 +130,213 @@ const renderer = new THREE.WebGLRenderer({
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
 renderer.setSize(window.innerWidth, window.innerHeight)
 renderer.outputColorSpace = THREE.SRGBColorSpace
+renderer.shadowMap.enabled = true
+renderer.shadowMap.type = THREE.VSMShadowMap
+renderer.toneMapping = THREE.ACESFilmicToneMapping
+renderer.toneMappingExposure = 0.86
 
 const pointer = new THREE.Vector2()
 const targetPointer = new THREE.Vector2()
+let targetScroll = 0
+let smoothScroll = 0
 const startTime = performance.now()
 
-const nebula = createNebula()
-scene.add(nebula)
+const suite = new THREE.Group()
+scene.add(suite)
 
-const filmFrames = createFilmFrames()
-scene.add(filmFrames)
+const sculpture = createPrismReel()
+suite.add(sculpture)
 
-const beamGroup = createLightBeams()
-scene.add(beamGroup)
+const projectionRig = createProjectionRig()
+suite.add(projectionRig)
 
-const keyLight = new THREE.PointLight(0x74f7ff, 9, 22)
-keyLight.position.set(-4, 2.5, 4)
-scene.add(keyLight)
+const dust = createDustField()
+scene.add(dust)
 
-const warmLight = new THREE.PointLight(0xff6b4a, 4, 18)
-warmLight.position.set(3, -1, 5)
-scene.add(warmLight)
+const floor = createFloor()
+scene.add(floor)
 
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+const lightCone = createLightCone()
+scene.add(lightCone)
 
-function createNebula() {
-  const count = 18000
+const keyLight = new THREE.SpotLight(0xffd2a1, 45, 28, Math.PI * 0.18, 0.72, 0.7)
+keyLight.position.set(-4.2, 5.8, 4.8)
+keyLight.target.position.set(0.2, 0.25, -0.4)
+keyLight.castShadow = true
+keyLight.shadow.mapSize.set(1024, 1024)
+scene.add(keyLight, keyLight.target)
+
+const rimLight = new THREE.PointLight(0x6f8fa8, 1.2, 14)
+rimLight.position.set(3.4, 1.2, -4.5)
+scene.add(rimLight)
+
+const cameraPath = new THREE.CatmullRomCurve3([
+  new THREE.Vector3(-2.9, 1.45, 8.6),
+  new THREE.Vector3(1.15, 1.2, 6.2),
+  new THREE.Vector3(3.3, 1.65, 2.6),
+  new THREE.Vector3(-0.35, 1.15, -2.4),
+])
+
+const targetPath = new THREE.CatmullRomCurve3([
+  new THREE.Vector3(-0.3, 0.5, -0.4),
+  new THREE.Vector3(0.15, 0.35, -0.65),
+  new THREE.Vector3(-0.8, 0.1, -1.35),
+  new THREE.Vector3(0.1, 0.2, -2.9),
+])
+
+function createPrismReel() {
+  const group = new THREE.Group()
+  const palette = [
+    new THREE.Color(0xf0a36d),
+    new THREE.Color(0x9fb8c7),
+    new THREE.Color(0xf4d2a6),
+    new THREE.Color(0x7c91a7),
+    new THREE.Color(0xc07654),
+    new THREE.Color(0xf7ead8),
+  ]
+
+  for (let i = 0; i < 7; i += 1) {
+    const geometry = new THREE.PlaneGeometry(1.15 + i * 0.045, 3.2 - i * 0.12, 18, 36)
+    const position = geometry.attributes.position
+    const phase = i * 0.72
+
+    for (let vertex = 0; vertex < position.count; vertex += 1) {
+      const y = position.getY(vertex)
+      const x = position.getX(vertex)
+      const bend = Math.sin(y * 1.65 + phase) * 0.22 + Math.cos(y * 0.8 + phase) * 0.08
+      position.setX(vertex, x + bend)
+      position.setZ(vertex, Math.sin(y * 1.15 + phase) * 0.16)
+    }
+
+    geometry.computeVertexNormals()
+
+    const material = new THREE.MeshPhysicalMaterial({
+      color: palette[i % palette.length],
+      metalness: 0,
+      roughness: 0.08 + i * 0.025,
+      transmission: 0.86,
+      thickness: 0.65,
+      ior: 1.52,
+      transparent: true,
+      opacity: 0.72,
+      side: THREE.DoubleSide,
+      clearcoat: 1,
+      clearcoatRoughness: 0.16,
+      attenuationColor: palette[(i + 2) % palette.length],
+      attenuationDistance: 1.4 + i * 0.12,
+    })
+
+    const slab = new THREE.Mesh(geometry, material)
+    const angle = (i / 7) * Math.PI * 2
+    slab.position.set(Math.cos(angle) * 0.58, 0.08 + Math.sin(i * 0.7) * 0.16, Math.sin(angle) * 0.58)
+    slab.rotation.set(0.08 * Math.sin(i), angle + Math.PI * 0.45, -0.12 + i * 0.045)
+    slab.castShadow = false
+    slab.receiveShadow = false
+    group.add(slab)
+  }
+
+  group.rotation.set(0.04, -0.56, -0.04)
+  return group
+}
+
+function createProjectionRig() {
+  const group = new THREE.Group()
+  const colors = [0xff9f68, 0xded6c2, 0x88a8b8]
+
+  colors.forEach((color, index) => {
+    const material = new THREE.MeshBasicMaterial({
+      color,
+      transparent: true,
+      opacity: index === 1 ? 0.38 : 0.28,
+      side: THREE.DoubleSide,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    })
+    const plane = new THREE.Mesh(new THREE.PlaneGeometry(1.6 - index * 0.24, 0.9 - index * 0.08), material)
+    plane.position.set(-0.8 + index * 0.95, 0.45 - index * 0.18, 0.45 - index * 0.72)
+    plane.rotation.set(-0.05 + index * 0.12, -0.38 + index * 0.25, 0.04 - index * 0.12)
+    group.add(plane)
+  })
+
+  return group
+}
+
+function createDustField() {
+  const count = 1200
   const positions = new Float32Array(count * 3)
-  const colors = new Float32Array(count * 3)
-  const color = new THREE.Color()
 
   for (let i = 0; i < count; i += 1) {
     const stride = i * 3
-    const radius = 1.2 + Math.random() * 6.8
-    const angle = i * 0.037 + Math.random() * 0.8
-    const arm = Math.sin(i * 0.013) * 0.9
-    const depth = (Math.random() - 0.5) * 4.8
-
-    positions[stride] = Math.cos(angle + arm) * radius * 0.88
-    positions[stride + 1] = (Math.random() - 0.5) * 2.2 + Math.sin(angle * 2.0) * 0.22
-    positions[stride + 2] = Math.sin(angle + arm) * radius * 0.46 + depth
-
-    const mix = Math.random()
-    color.setHSL(mix < 0.5 ? 0.52 : 0.02, 0.78, 0.52 + Math.random() * 0.25)
-    colors[stride] = color.r
-    colors[stride + 1] = color.g
-    colors[stride + 2] = color.b
+    positions[stride] = (Math.random() - 0.5) * 12
+    positions[stride + 1] = Math.random() * 4.2 - 0.5
+    positions[stride + 2] = (Math.random() - 0.5) * 10
   }
 
   const geometry = new THREE.BufferGeometry()
   geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3))
-  geometry.setAttribute('color', new THREE.BufferAttribute(colors, 3))
 
   const material = new THREE.PointsMaterial({
-    size: 0.026,
-    vertexColors: true,
+    color: 0xe8d3bd,
+    size: 0.012,
     transparent: true,
-    opacity: 0.74,
+    opacity: 0.34,
     depthWrite: false,
     blending: THREE.AdditiveBlending,
   })
 
-  const points = new THREE.Points(geometry, material)
-  points.rotation.set(-0.2, 0.05, -0.08)
-  return points
+  return new THREE.Points(geometry, material)
 }
 
-function createFilmFrames() {
+function createFloor() {
   const group = new THREE.Group()
-  const geometries = [
-    new THREE.BoxGeometry(1.2, 0.72, 0.035),
-    new THREE.BoxGeometry(0.9, 1.2, 0.035),
-    new THREE.BoxGeometry(1.55, 0.88, 0.035),
-  ]
-
-  const materials = [
-    new THREE.MeshStandardMaterial({ color: 0x11151b, emissive: 0x184e55, metalness: 0.7, roughness: 0.24 }),
-    new THREE.MeshStandardMaterial({ color: 0x15100f, emissive: 0x5a1f18, metalness: 0.6, roughness: 0.32 }),
-    new THREE.MeshStandardMaterial({ color: 0x17181b, emissive: 0x3f3456, metalness: 0.52, roughness: 0.28 }),
-  ]
-
-  const placements = [
-    [-3.2, 1.05, -0.9],
-    [2.9, -0.65, -1.5],
-    [1.7, 1.5, -3.0],
-    [-1.8, -1.35, -2.2],
-  ]
-
-  placements.forEach((placement, index) => {
-    const mesh = new THREE.Mesh(geometries[index % geometries.length], materials[index % materials.length])
-    mesh.position.set(placement[0], placement[1], placement[2])
-    mesh.rotation.set(index * 0.34, -0.62 + index * 0.22, 0.24 - index * 0.12)
-    group.add(mesh)
-
-    const edges = new THREE.LineSegments(
-      new THREE.EdgesGeometry(mesh.geometry),
-      new THREE.LineBasicMaterial({ color: index % 2 ? 0xff765f : 0x8af6ff, transparent: true, opacity: 0.56 }),
-    )
-    mesh.add(edges)
+  const floorMaterial = new THREE.MeshStandardMaterial({
+    color: 0x070708,
+    roughness: 0.52,
+    metalness: 0.08,
   })
+  const plane = new THREE.Mesh(new THREE.PlaneGeometry(90, 90), floorMaterial)
+  plane.rotation.x = -Math.PI / 2
+  plane.position.y = -1.62
+  plane.receiveShadow = true
+  group.add(plane)
+
+  const sheen = new THREE.Mesh(
+    new THREE.CircleGeometry(5.8, 80),
+    new THREE.MeshBasicMaterial({
+      color: 0x9b6b4a,
+      transparent: true,
+      opacity: 0.12,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+    }),
+  )
+  sheen.rotation.x = -Math.PI / 2
+  sheen.position.set(-0.55, -1.6, 0.2)
+  sheen.scale.set(1.45, 0.38, 1)
+  group.add(sheen)
 
   return group
 }
 
-function createLightBeams() {
-  const group = new THREE.Group()
+function createLightCone() {
+  const geometry = new THREE.CylinderGeometry(0.16, 2.8, 8.5, 48, 1, true)
   const material = new THREE.MeshBasicMaterial({
-    color: 0x9ee7f0,
+    color: 0xffc18f,
     transparent: true,
-    opacity: 0.08,
+    opacity: 0.055,
+    side: THREE.DoubleSide,
     depthWrite: false,
     blending: THREE.AdditiveBlending,
   })
+  const cone = new THREE.Mesh(geometry, material)
+  cone.position.set(-1.7, 1.65, 1.45)
+  cone.rotation.set(Math.PI * 0.48, 0.05, -0.42)
+  return cone
+}
 
-  for (let i = 0; i < 6; i += 1) {
-    const geometry = new THREE.CylinderGeometry(0.01, 0.16 + i * 0.02, 7.5, 24, 1, true)
-    const beam = new THREE.Mesh(geometry, material)
-    beam.position.set(-2.7 + i * 1.1, -0.4 + Math.sin(i) * 0.28, -2.8 - i * 0.42)
-    beam.rotation.set(Math.PI / 2.2, 0.25 + i * 0.1, -0.55 + i * 0.2)
-    group.add(beam)
-  }
-
-  return group
+function updateScrollProgress() {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight
+  targetScroll = scrollable > 0 ? window.scrollY / scrollable : 0
 }
 
 function onPointerMove(event: PointerEvent) {
@@ -273,22 +348,28 @@ function onResize() {
   camera.aspect = window.innerWidth / window.innerHeight
   camera.updateProjectionMatrix()
   renderer.setSize(window.innerWidth, window.innerHeight)
+  updateScrollProgress()
 }
 
 function animate() {
   const elapsed = (performance.now() - startTime) / 1000
-  pointer.lerp(targetPointer, 0.055)
+  smoothScroll += (targetScroll - smoothScroll) * 0.065
+  pointer.lerp(targetPointer, 0.06)
 
-  const motionScale = reducedMotion ? 0.18 : 1
-  nebula.rotation.y = elapsed * 0.026 * motionScale + pointer.x * 0.12
-  nebula.rotation.x = -0.2 + pointer.y * 0.045
-  filmFrames.rotation.y = Math.sin(elapsed * 0.24) * 0.08 + pointer.x * 0.18
-  filmFrames.rotation.x = Math.cos(elapsed * 0.18) * 0.04 - pointer.y * 0.08
-  beamGroup.rotation.z = Math.sin(elapsed * 0.18) * 0.06
+  const pathT = THREE.MathUtils.clamp(smoothScroll, 0, 1)
+  const cameraPoint = cameraPath.getPoint(pathT)
+  const targetPoint = targetPath.getPoint(pathT)
 
-  camera.position.x = pointer.x * 0.35
-  camera.position.y = 0.7 + pointer.y * 0.2
-  camera.lookAt(0, 0, 0)
+  camera.position.copy(cameraPoint)
+  camera.position.x += pointer.x * 0.24
+  camera.position.y += pointer.y * 0.14
+  camera.lookAt(targetPoint)
+
+  sculpture.rotation.y = -0.56 + elapsed * 0.075 + pointer.x * 0.09 + smoothScroll * Math.PI * 0.72
+  sculpture.rotation.x = 0.04 + pointer.y * 0.05
+  projectionRig.rotation.y = Math.sin(elapsed * 0.32) * 0.04 + smoothScroll * 0.4
+  dust.rotation.y = elapsed * 0.018
+  lightCone.material.opacity = 0.045 + Math.sin(elapsed * 0.45) * 0.012
 
   renderer.render(scene, camera)
   window.requestAnimationFrame(animate)
@@ -296,5 +377,7 @@ function animate() {
 
 window.addEventListener('pointermove', onPointerMove)
 window.addEventListener('resize', onResize)
+window.addEventListener('scroll', updateScrollProgress, { passive: true })
 
+updateScrollProgress()
 animate()
